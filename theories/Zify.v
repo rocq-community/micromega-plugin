@@ -14,4 +14,6 @@
 (*                                                                      *)
 (************************************************************************)
 
-Declare ML Module "rocq-micromega-plugin.zify".
+Attributes deprecated(since="micromega-plugin 1.0", note="Use 'tify' instead.").
+
+Declare ML Module "rocq-micromega-plugin.tify".
