@@ -17,6 +17,8 @@
 From Corelib Require Import PosDef.
 From micromega_plugin Require Export ring_checker.
 
+Unset Universe Polymorphism.
+
 Set Implicit Arguments.
 
 Register PEc as micromega_plugin.PExpr.PEc.

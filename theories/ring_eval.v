@@ -11,6 +11,8 @@
 From Corelib Require Import BinNums.
 From micromega_plugin Require Import ring_checker.
 
+Unset Universe Polymorphism.
+
 Set Implicit Arguments.
 
 Section PEeval.

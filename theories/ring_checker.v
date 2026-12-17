@@ -11,6 +11,8 @@
 From micromega_plugin Require Import PosDef.
 From Corelib Require Import IntDef.
 
+Unset Universe Polymorphism.
+
 Set Implicit Arguments.
 
 (** The ring tactic is a decision procedure for ring equalities.

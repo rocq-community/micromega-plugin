@@ -1,6 +1,8 @@
 From micromega_plugin Require Import PosDef.
 From Corelib Require Import IntDef.
 
+Unset Universe Polymorphism.
+
 (** * Rational numbers to serve as interface for the micromega plugin
 
 Beware: this type is useful for effective computations but it is

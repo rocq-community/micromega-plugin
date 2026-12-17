@@ -17,6 +17,8 @@
 From Corelib Require Import BinNums.
 From micromega_plugin Require Import RatDef formula witness.
 
+Unset Universe Polymorphism.
+
 (** This file provide access to the witness generation tactics
 of the micromega OCaml plugin. The following tactics are provided,
 where [ffQ : BFormula (Formula Q) isProp]
