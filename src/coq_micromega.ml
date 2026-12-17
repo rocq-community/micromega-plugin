@@ -2196,7 +2196,7 @@ let really_call_csdpcert :
     provername -> micromega_polys -> Sos_types.positivstellensatz option =
  fun provername poly ->
   require_csdp();
-  let cmdname = "csdpcert" in
+  let cmdname = "micromega_csdpcert" in
   match (command cmdname [|cmdname|] (provername, poly) : csdp_certificate) with
   | F str ->
     if debug then Printf.fprintf stdout "really_call_csdpcert : %s\n" str;

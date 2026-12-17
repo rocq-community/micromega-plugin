@@ -19,5 +19,5 @@
    "logpath:micromega-plugin"))
  (depends
   (ocaml (>= 4.09.0))
-  (rocq-core (and (>= 9.0) (< 9.2~)))
+  (rocq-core (and (>= 9.0) (< 9.4~)))
   ppx_optcomp))
