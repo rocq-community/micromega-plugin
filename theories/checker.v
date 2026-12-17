@@ -19,6 +19,8 @@ From Corelib Require Import BinNums PosDef IntDef.
 From micromega_plugin Require Import RatDef.
 From micromega_plugin Require Export formula witness.
 
+Unset Universe Polymorphism.
+
 (** This file provides the computational part (checker) of the micromega
 tactics. This checker uses the reified formula to be proved
 (see formula.v) and a witness provided, from the formula,

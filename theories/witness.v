@@ -12,6 +12,8 @@ From Corelib Require Import BinNums.
 From micromega_plugin Require Import RatDef.
 From micromega_plugin Require Export ring_checker.
 
+Unset Universe Polymorphism.
+
 Set Implicit Arguments.
 
 Register Pc as micromega_plugin.Pol.Pc.

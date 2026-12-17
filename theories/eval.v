@@ -18,6 +18,8 @@ From Corelib Require Import PosDef.
 From micromega_plugin Require Import formula witness.
 From micromega_plugin Require Export ring_eval.
 
+Unset Universe Polymorphism.
+
 Set Implicit Arguments.
 
 Section Feval.
